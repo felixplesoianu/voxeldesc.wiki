@@ -3,10 +3,10 @@
   <h2>Properties</h2>
   
   <dl>
-   <dt><a href="console.html">.console</a></dt>
-   <dt><a href="scene.html">.scene</a></dt>
-   <dt><a href="camera.html">.camera</a></dt>
-   <dt><a href="canvas.html">.canvas</a></dt>
+   <dt>[[.console|Console object]]</dt>
+   <dt>[[.scene|Scene object]]</dt>
+   <dt>[[.camera|Camera object]]</dt>
+   <dt>[[.canvas|Canvas object]]</dt>
    <dd>These are the same objects you can also access directly as a convenience; they actually "live" inside the app object.</dd>
    <dt>.window</dt>
    <dt>.helpdlg</dt>
