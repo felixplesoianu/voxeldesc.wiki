@@ -1,11 +1,11 @@
   <p>By default, VoxelDesc exposes just five basic objects to the scripting engine:
   
   <ul>
-   <li><a href="scene">Scene</a>
-   <li><a href="camera">Camera</a>
-   <li><a href="canvas">Canvas</a>
-   <li><a href="app">App</a>
-   <li><a href="console">Console</a>
+   <li>[[Scene|Scene object]]
+   <li>[[Camera|Camera object]]
+   <li>[[Canvas|Canvas object]]
+   <li>[[App|App object]]
+   <li>[[Console|Console object]]
   </ul>
   
   <p>Of these, you're going to use scene and camera 80% of the time. The others are mostly so you can say things like,
