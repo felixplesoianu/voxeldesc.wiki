@@ -21,16 +21,16 @@
   <h2>Table of contents</h2>
   
   <ul>
-   <li><a href="example">Advanced example</a>
-   <li><a href="features">Features and limitations</a>
+   <li>[[Advanced example]]
+   <li>[[Features and limitations]]
    <li>
-    <a href="objects">Predefined objects</a>
+    [[Predefined objects]]
     <ul>
-     <li><a href="scene">Scene</a>
-     <li><a href="camera">Camera</a>
-     <li><a href="canvas">Canvas</a>
-     <li><a href="app">App</a>
-     <li><a href="console">Console</a>
+     <li>[[Scene|Scene object]]
+     <li>[[Camera|Camera object]]
+     <li>[[Canvas|Canvas object]]
+     <li>[[App|App object]]
+     <li>[[Console|Console object]]
     </ul>
    </li>
   </ul>
