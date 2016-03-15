@@ -1,9 +1,9 @@
   <h2>Properties</h2>
   
   <dl>
-   <dt><a href="scene">.scene</a></dt>
-   <dt><a href="camera">.camera</a></dt>
-   <dd>These are the same objects you can also access directly as a convenience; they actually "live" inside the <a href="app">app object</a>.</dd>
+   <dt>[[.scene|Scene object]]</dt>
+   <dt>[[.camera|Camera object]]</dt>
+   <dd>These are the same objects you can also access directly as a convenience; they actually "live" inside the [[App object]].</dd>
    <dt>.messages</dt>
    <dd>The last 100 messages displayed, same as in the app object. The canvas only shows the last 16 though.</dd>
    <dt>.showGrid</dt>
