@@ -6,10 +6,12 @@
   
   <p>Type the following at the command line (press Enter each time):</p> 
 
-        camera.moveTo(0, 15, -30);
-        scene.color(red).from(-4, -4, -4).fill(4, 4, 4);
-        scene.color(green).from(-2, -2, -2).fill(4, 4, 4);
-        scene.color(blue).from(0, 0, 0).fill(4, 4, 4);
+```javascript
+camera.moveTo(0, 15, -30);
+scene.color(red).from(-4, -4, -4).fill(4, 4, 4);
+scene.color(green).from(-2, -2, -2).fill(4, 4, 4);
+scene.color(blue).from(0, 0, 0).fill(4, 4, 4);
+```
   
   <p>Ta-daa! You're off to a good start! Now go click all the buttons
   and see what they do.
@@ -26,12 +28,14 @@ The scripting language used in VoxelDesc is Javascript, the same as in any web b
 
   <p>Open the scripting console and paste in the following code:
 
-        camera.moveTo(10, 30, -40);
-        for (x = 0; x &lt;= 20; x += 2)
-                for (y = 0; y &lt;= 20; y += 2)
-                        for (z = 0; z &lt;= 20; z += 2)
-                                scene.color(x * 10, y * 10, z * 10).dot(x, y, z);
-        canvas.repaint();
+```javascript
+camera.moveTo(10, 30, -40);
+for (x = 0; x <= 20; x += 2)
+        for (y = 0; y <= 20; y += 2)
+                for (z = 0; z <= 20; z += 2)
+                        scene.color(x * 10, y * 10, z * 10).dot(x, y, z);
+canvas.repaint();
+```
   
   <p>Now press Alt-R, or click the "Run" button on the console toolbar.
   (You can't use the Enter key because you need it to edit scripts here.)
