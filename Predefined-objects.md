@@ -10,11 +10,11 @@
   
   <p>Of these, you're going to use scene and camera 80% of the time. The others are mostly so you can say things like,
   
-  <code><pre>
-        canvas.repaint();
-        app.window.setSize(1280, 1024);
-        console.window.visible = true;
-  </pre></code>
+```javascript
+canvas.repaint();
+app.window.setSize(1280, 1024);
+console.window.visible = true;
+```
   
   <blockquote><b>Note for Java programmers</b><br>Yes, those are regular Java properties in the above example. <code>console.getWindow().setVisible(true);</code> works just as well (it's just a JFrame). But Javascript accepts a shorter, friendlier syntax.</blockquote>
   
